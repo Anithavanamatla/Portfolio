@@ -8,7 +8,7 @@ import aiStudyMate from "../assets/projects/ai-studymate.png";
 import technicalContent from "../assets/projects/technical-content.png";
 import handsMen from "../assets/projects/handsmen-threads.png";
 import medGuard from "../assets/projects/medguard.png";
-import imageColorisation from "../assets/projects/image-colorisation.png";
+import imageColorisation from "../assets/projects/image_colorisation.png";
 
 export const PROJECTS = [
   {
