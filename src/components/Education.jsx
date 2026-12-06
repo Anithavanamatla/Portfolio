@@ -3,9 +3,6 @@ import React from "react";
 import { motion } from "framer-motion";
 import { fadeLeft, fadeRight, fadeUp } from "../animation";
 
-import interImage from "../assets/education/inter-986.jpg";
-import schoolAward from "../assets/education/school-award.jpg";
-
 export default function Education() {
   return (
     <section id="education" className="py-20 bg-gray-50 dark:bg-gray-900">
@@ -97,13 +94,7 @@ export default function Education() {
                 </div>
               </div>
 
-              <div className="md:w-64">
-                <img
-                  src={interImage}
-                  alt="Intermediate academic achievement"
-                  className="w-full h-48 object-cover rounded-lg border border-gray-200 dark:border-gray-600"
-                />
-              </div>
+             
             </div>
           </motion.div>
 
@@ -139,13 +130,7 @@ export default function Education() {
                 </div>
               </div>
 
-              <div className="md:w-64">
-                <img
-                  src={schoolAward}
-                  alt="School Best Performer Award"
-                  className="w-full h-48 object-cover rounded-lg border border-gray-200 dark:border-gray-600"
-                />
-              </div>
+             
             </div>
           </motion.div>
 
