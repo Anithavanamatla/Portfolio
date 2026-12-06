@@ -36,7 +36,7 @@ export default function Education() {
             <p className="text-gray-700 dark:text-gray-300 mt-1">
               Prasad V. Potluri Siddhartha Institute of Technology (PVPSIT)
             </p>
-            <p className="text-sm mt-1 text-gray-500">CGPA: <b>9.06</b></p>
+            <p className="text-sm mt-1 text-gray-500">CGPA: <b>9.09</b></p>
           </motion.div>
 
 
@@ -77,7 +77,7 @@ export default function Education() {
               SSC – SVPM Kairali EM School
             </h3>
             <p className="text-sm mt-1 text-gray-500">
-              GPA: <b>9.9</b>
+              GPA: <b>597 / 600</b>
             </p>
 
             <h4 className="text-lg font-semibold mt-4 mb-2">Achievement</h4>
