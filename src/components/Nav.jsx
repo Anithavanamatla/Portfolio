@@ -54,13 +54,13 @@ export default function Nav() {
           </a>
 
           {/* Resume Download */}
-          <a
-            href="/assets/anitha.pdf"
-            download
-            className="text-white bg-indigo-600 px-3 py-1 rounded-md shadow hover:bg-indigo-700 transition"
-          >
-            Download Resume
-          </a>
+         <a
+  href={`${import.meta.env.BASE_URL}Resume_software_anitha.pdf`}
+  download="Anitha_Vanamatla_Resume.pdf"
+  className="px-4 py-2 bg-white text-indigo-700 rounded-md shadow hover:scale-[1.02] transition"
+>
+  Download Resume
+</a>
         </div>
 
         {/* Mobile */}
