@@ -16,7 +16,7 @@ export default function Contact() {
 
     emailjs
       .send(
-        "YOUR_SERVICE_ID",
+        "vanamatlaanitha@gmail.com",
         "YOUR_TEMPLATE_ID",
         {
           from_name: form.name,
