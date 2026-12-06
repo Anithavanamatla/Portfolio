@@ -61,7 +61,7 @@ export const PROJECTS = [
     description:
       "Developed a machine learning-based healthcare fraud detection system using Decision Tree and Support Vector Machine algorithms, achieving 93.32% accuracy.",
     tech: ["Python", "Machine Learning", "Decision Tree", "SVM"],
-    github: "https://github.com/Anithavanamatla/MedGuard",
+    github: "https://github.com/Anithavanamatla/MedGuard_Project",
     live: "",
   },
   {
