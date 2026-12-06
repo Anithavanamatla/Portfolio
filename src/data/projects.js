@@ -4,7 +4,7 @@ import smartbridge from "../assets/projects/smartbridge.png";
 import climate from "../assets/projects/climate.png";
 import weather from "../assets/projects/weather.png";
 import glaucoma from "../assets/projects/glaucoma.png";
-import aiStudyMate from "../assets/projects/ai-studymate.png";
+import aiStudyMate from "../assets/projects/AI StudyMate.png";
 import technicalContent from "../assets/projects/technical-content.png";
 import handsMen from "../assets/projects/handsmen-threads.png";
 import medGuard from "../assets/projects/medguard.png";
