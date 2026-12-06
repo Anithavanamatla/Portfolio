@@ -31,9 +31,14 @@ export default function Hero() {
               </a>
 
               {/* Make sure you placed resume at public/resume.pdf */}
-              <a href="/Resume_software_anitha.pdf" target="_blank" rel="noreferrer" className="px-4 py-2 border border-white text-white rounded-md hover:bg-white/10 transition">
-                View Resume
-              </a>
+              <a
+  href={`${import.meta.env.BASE_URL}Resume_software_anitha.pdf`}
+  target="_blank"
+  rel="noreferrer"
+  className="px-4 py-2 border border-white text-white rounded-md hover:bg-white/10 transition"
+>
+  View Resume
+</a>
             </div>
 
             <div className="mt-6 text-sm text-gray-200 space-y-2">
