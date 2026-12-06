@@ -16,14 +16,14 @@ export default function Contact() {
 
     emailjs
       .send(
-        "vanamatlaanitha@gmail.com",
-        "YOUR_TEMPLATE_ID",
+        "service_6yeyv9a",
+        "template_izjgzko",
         {
           from_name: form.name,
           from_email: form.email,
           message: form.message,
         },
-        "YOUR_PUBLIC_KEY"
+        "YnxUGO3Ib_ojUkFLl"
       )
       .then(() => {
         setStatus("Message Sent Successfully ✔️");
