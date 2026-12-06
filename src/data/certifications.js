@@ -23,10 +23,10 @@ import cloudInternship from "../assets/certifications/Virtual_internships/cloud.
 import salesforceInternship from "../assets/certifications/Virtual_internships/salesforce_internship.png";
 import zeroTrust from "../assets/certifications/Virtual_internships/zerotrust.png";
 
-import 49hr from "../assets/certifiactions/courses/49hrcode.png";
-import 56hr from "../assets/certifiactions/courses/56.png";
+import course49chr from "../assets/certifications/courses/49hrcode.png";
+import course56hr from "../assets/certifications/courses/56.png";
 
-import aifoundation from "../assets/certifiactions/infosys/aifoundation.png";
+import aifoundation from "../assets/certifications/infosys/aifoundation.png";
 import api from "../assets/certifications/infosys/api.png";
 import blockchain from "../assets/certifications/infosys/blockchain.png";
 import jcf from "../assets/certifications/infosys/jcf.png";
