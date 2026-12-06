@@ -13,7 +13,7 @@ import zscalerNetworking from "../assets/certifications/zscaler_networking.png";
 
 import ccna2 from "../assets/certifications/Cisco/CCNA2.png";
 import ccna1 from "../assets/certifications/Cisco/ccna1.png";
-import cyberSecurity from "../assets/certifications/Cisco/cybersecurity.png";
+import cyberSecurity from "../assets/certifications/Cisco/cybersecuritry.png";
 import cyberSecurityEssentials from "../assets/certifications/Cisco/cybersecurityessentials.png";
 import pythonEssentials1 from "../assets/certifications/Cisco/pythoness1.png";
 import pythonEssentials2 from "../assets/certifications/Cisco/pythoness2.png";
